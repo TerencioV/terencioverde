@@ -20,7 +20,7 @@
     "/index.html": ["Terencio Verde | Independent Apparel, Art & Interactive Clothing", "Terencio Verde is an independent apparel brand rooted in Central Texas, blending hometown culture, artist collaborations, Web3 and interactive clothing."],
     "/hometown.html": ["Hometown Collection | Terencio Verde", "Explore the Terencio Verde Hometown collection: apparel inspired by regional culture, Americana, music, local stories and the places that stay with us."],
     "/collaborations.html": ["Artist Collaborations | Terencio Verde", "Terencio Verde artist collaborations pair independent, emerging and international artists with limited-run apparel and visible artist credit."],
-    "/web3.html": ["Web3 Collection | Terencio Verde", "Explore Terencio Verde Web3 projects, digital characters, NFT-inspired artwork, Cosmic Dream Bog and connected physical merchandise."],
+    "/web3.html": ["Web3 Collection | Terencio Verde", "Explore Terencio Verde Web3 projects, digital characters, NFT-inspired artwork, Spelldrifters and connected physical merchandise."],
     "/interactive.html": ["Interactive Apparel | Terencio Verde", "Discover Terencio Verde interactive apparel: physical clothing designed to connect with digital experiences and evolving creative projects."]
   };
 
