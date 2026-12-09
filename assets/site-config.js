@@ -162,14 +162,6 @@
     });
   }
 
-  function enhanceWeb3() {
-    if (location.pathname !== "/web3.html") return;
-    const hero = document.querySelector(".hero");
-    if (!hero) return;
-
-    hero.classList.add("tv-web3-hero");
-  }
-
   addSeo();
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -178,6 +170,5 @@
     applySharedText();
     ensureLegalFooterLinks();
     markEmptyHeroArt();
-    enhanceWeb3();
   });
 })();
