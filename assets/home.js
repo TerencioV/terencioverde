@@ -332,11 +332,11 @@ document.addEventListener(
 
 
       heroCharacter.src =
-        "/assets/terencio-hero.png";
+        "/assets/spelldrifters-eye-mosaic.webp";
 
 
       heroCharacter.alt =
-        "Terencio presenting the Terencio Verde brand";
+        "Colorful mosaic eye from Spelldrifters";
 
 
       heroCharacter.decoding =
