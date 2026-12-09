@@ -168,20 +168,6 @@
     if (!hero) return;
 
     hero.classList.add("tv-web3-hero");
-    if (hero.querySelector(".tv-web3-photo-credit")) return;
-
-    const credit = document.createElement("p");
-    credit.className = "tv-web3-photo-credit";
-    credit.append("Photo was taken by Terencio in the ");
-
-    const link = document.createElement("a");
-    link.href = "https://launch.otherside.xyz";
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    link.textContent = "launch.otherside.xyz";
-
-    credit.appendChild(link);
-    hero.appendChild(credit);
   }
 
   addSeo();
